@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'dukcapil';
-  src:  url('fonts/dukcapil.eot?iyxay6');
-  src:  url('fonts/dukcapil.eot?iyxay6#iefix') format('embedded-opentype'),
-    url('fonts/dukcapil.ttf?iyxay6') format('truetype'),
-    url('fonts/dukcapil.woff?iyxay6') format('woff'),
-    url('fonts/dukcapil.svg?iyxay6#dukcapil') format('svg');
+  src:  url('./dukcapil.eot?iyxay6');
+  src:  url('./dukcapil.eot?iyxay6#iefix') format('embedded-opentype'),
+    url('./dukcapil.ttf?iyxay6') format('truetype'),
+    url('./dukcapil.woff?iyxay6') format('woff'),
+    url('./dukcapil.svg?iyxay6#dukcapil') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
