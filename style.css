@@ -1,0 +1,94 @@
+@font-face {
+  font-family: 'dukcapil';
+  src:  url('fonts/dukcapil.eot?iyxay6');
+  src:  url('fonts/dukcapil.eot?iyxay6#iefix') format('embedded-opentype'),
+    url('fonts/dukcapil.ttf?iyxay6') format('truetype'),
+    url('fonts/dukcapil.woff?iyxay6') format('woff'),
+    url('fonts/dukcapil.svg?iyxay6#dukcapil') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="ddc-"], [class*=" ddc-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'dukcapil' !important;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ddc-gfml:before {
+  content: "\e900";
+  fill: #dbdbdb;
+}
+.ddc-gmle:before {
+  content: "\e901";
+  fill: #dbdbdb;
+}
+.ddc-iddc:before {
+  content: "\e902";
+  fill: #ebecec;
+}
+.ddc-pddk:before {
+  content: "\e903";
+  fill: #dbdbdb;
+}
+.ddc-rbio:before {
+  content: "\e904";
+  fill: #dbdbdb;
+}
+.ddc-cktp:before {
+  content: "\e905";
+  fill: #dbdbdb;
+}
+.ddc-sktp:before {
+  content: "\e906";
+  fill: #dbdbdb;
+}
+.ddc-ckk:before {
+  content: "\e907";
+  fill: #dbdbdb;
+}
+.ddc-ckia:before {
+  content: "\e908";
+  fill: #dbdbdb;
+}
+.ddc-skia:before {
+  content: "\e909";
+  fill: #dbdbdb;
+}
+.ddc-ikd:before {
+  content: "\e90a";
+  fill: #dbdbdb;
+}
+.ddc-spd:before {
+  content: "\e90b";
+  fill: #dbdbdb;
+}
+.ddc-spk:before {
+  content: "\e90c";
+  fill: #dbdbdb;
+}
+.ddc-al:before {
+  content: "\e90d";
+  fill: #dbdbdb;
+}
+.ddc-am:before {
+  content: "\e90e";
+  fill: #dbdbdb;
+}
+.ddc-ak:before {
+  content: "\e90f";
+  fill: #dbdbdb;
+}
+.ddc-ac:before {
+  content: "\e910";
+  fill: #dbdbdb;
+}
